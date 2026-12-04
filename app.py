@@ -41,14 +41,230 @@ st.markdown("""
     }
 
     [data-testid="stHeader"] {
-        background: rgba(244, 246, 242, 0.92);
+        background: rgba(247, 248, 251, 0.96) !important;
+        z-index: 99999 !important;
     }
 
-    [data-testid="stToolbar"],
+    button[data-testid="baseButton-headerNoPadding"] {
+        position: fixed !important;
+        left: 12px !important;
+        top: 10px !important;
+        z-index: 100300 !important;
+        width: 32px !important;
+        height: 32px !important;
+        min-width: 32px !important;
+        min-height: 32px !important;
+        margin: 0 !important;
+        padding: 4px !important;
+        background: #FFFFFF !important;
+        border: 1px solid #D7DAE5 !important;
+        border-radius: 50% !important;
+        box-shadow: 0 3px 10px rgba(27, 29, 38, 0.14) !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        color: #315BCC !important;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"] svg,
+    button[data-testid="baseButton-headerNoPadding"] path,
+    button[data-testid="baseButton-headerNoPadding"] * {
+        width: 20px !important;
+        height: 20px !important;
+        color: #315BCC !important;
+        fill: #315BCC !important;
+        stroke: #315BCC !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    [data-testid="stHeader"] button,
+    [data-testid="stHeader"] [role="button"] {
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        min-height: 40px !important;
+        margin: 3px 0 0 4px !important;
+        background: #315BCC !important;
+        border: 1px solid #254AA9 !important;
+        border-radius: 8px !important;
+        box-shadow: 0 5px 16px rgba(27, 29, 38, 0.22) !important;
+        color: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        z-index: 100002 !important;
+    }
+
+    [data-testid="stHeader"] button svg,
+    [data-testid="stHeader"] [role="button"] svg,
+    [data-testid="stHeader"] button *,
+    [data-testid="stHeader"] [role="button"] * {
+        width: 22px !important;
+        height: 22px !important;
+        color: #FFFFFF !important;
+        fill: #FFFFFF !important;
+        stroke: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"]:hover {
+        background: #EEF3FF !important;
+        border-color: #315BCC !important;
+    }
+
+    [data-testid="stHeader"] button:hover,
+    [data-testid="stHeader"] [role="button"]:hover {
+        background: #254AA9 !important;
+        border-color: #1E3E8E !important;
+    }
+
+    [data-testid="stToolbar"] {
+        z-index: 100001 !important;
+        width: auto !important;
+        display: block !important;
+        visibility: visible !important;
+    }
+
+    #MainMenu,
+    #stMainMenu,
+    [data-testid="stMainMenu"] {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: fixed !important;
+        left: 12px !important;
+        top: 10px !important;
+        z-index: 100400 !important;
+    }
+
+    [data-testid="stToolbar"] {
+        visibility: visible !important;
+        display: block !important;
+    }
+
     [data-testid="stDecoration"],
     footer,
-    #MainMenu {
-        visibility: hidden;
+    [data-testid="stToolbar"] button[data-testid="baseButton-header"],
+    .stDeployButton,
+    [data-testid="stHeader"] button[kind="header"],
+    [data-testid="stHeader"] [data-testid="baseButton-header"] {
+        visibility: hidden !important;
+        display: none !important;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"]:has(svg path[d*="M12 8"]),
+    span[data-testid="stMainMenu"]:has(button svg path[d*="M12 8"]){
+        display: block !important;
+        visibility: visible !important;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"] {
+        position: fixed !important;
+        left: 12px !important;
+        top: 8px !important;
+        z-index: 100300 !important;
+        width: 30px !important;
+        height: 30px !important;
+        min-width: 30px !important;
+        min-height: 30px !important;
+        padding: 3px !important;
+        margin: 0 !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"]::before {
+        content: "‹";
+        display: block;
+        width: 30px;
+        height: 30px;
+        line-height: 26px;
+        text-align: center;
+        color: #315BCC;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 34px;
+        font-weight: 800;
+        pointer-events: none;
+    }
+
+    button[data-testid="baseButton-headerNoPadding"] svg,
+    button[data-testid="baseButton-headerNoPadding"] path,
+    button[data-testid="baseButton-headerNoPadding"] * {
+        display: none !important;
+        width: 20px !important;
+        height: 20px !important;
+        color: #315BCC !important;
+        fill: #315BCC !important;
+        stroke: #315BCC !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    [data-testid="stSidebarCollapsedControl"] {
+        position: fixed !important;
+        left: 10px !important;
+        top: 8px !important;
+        z-index: 100000 !important;
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 40px !important;
+        background: #315BCC !important;
+        border: 1px solid #254AA9 !important;
+        border-radius: 8px !important;
+        box-shadow: 0 5px 16px rgba(27, 29, 38, 0.22) !important;
+        color: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    [data-testid="stSidebarCollapsedControl"] * {
+        color: #FFFFFF !important;
+        fill: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    [data-testid="stSidebarCollapsedControl"] svg,
+    [data-testid="stSidebarCollapsedControl"] button,
+    [data-testid="stSidebarCollapsedControl"] [role="button"] {
+        display: block !important;
+        width: 22px !important;
+        height: 22px !important;
+        color: #FFFFFF !important;
+        fill: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    [data-testid="stSidebarCollapsedControl"]::after {
+        content: "Menu";
+        position: fixed;
+        left: 62px;
+        top: 12px;
+        z-index: 100001;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        padding: 0 10px;
+        border: 1px solid #315BCC;
+        border-radius: 7px;
+        background: #FFFFFF;
+        color: #315BCC;
+        box-shadow: 0 4px 12px rgba(27, 29, 38, 0.16);
+        font-size: 12px;
+        font-weight: 800;
+        pointer-events: none;
+    }
+
+    [data-testid="stSidebarCollapsedControl"]:hover {
+        background: #254AA9 !important;
+        border-color: #1E3E8E !important;
+        transform: translateY(-1px);
     }
 
     [data-testid="stSidebar"] {
