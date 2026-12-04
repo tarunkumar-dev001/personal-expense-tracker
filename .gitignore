@@ -1,4 +1,5 @@
-"expenses.db" 
-"__pycache__/" 
-".venv/" 
-".streamlit/" 
+expenses.db
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/
